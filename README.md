@@ -1,49 +1,50 @@
-# Hi, I'm Naveen Kumar
+# Hi, I'm Naveen Kumar 👋
 
-I am a B.Tech CSE student learning software development and building my programming fundamentals step by step.
+**B.Tech CSE Student at GLA University, Mathura** focused on building strong programming fundamentals and preparing for software development placements.
 
-Right now, my GitHub reflects my practice in C, Java, object-oriented programming basics, and problem-solving exercises. I am using this space to document my learning journey and improve the quality of my code, projects, and technical communication as I prepare for software development placements.
+I'm currently working with **C and Java** and strengthening my understanding of **OOP, Data Structures & Algorithms, problem solving, Git, and GitHub**.
 
-## Current Learning
+## 🚀 What I'm Learning
 
-**Current skills**
+* **Languages:** C, Java
+* **Core:** OOP, Data Structures & Algorithms, Problem Solving
+* **Tools:** Git, GitHub, IntelliJ IDEA, VS Code
+* **Current Semester:** 3rd Semester
+* **Current Focus:** Data Structures & Algorithms
 
-- C programming fundamentals
-- Java programming basics
-- Object-oriented programming practice
-- Git and GitHub for version control
+## 📚 Current Focus
 
-**Currently learning**
+* Learning **Data Structures & Algorithms **
+* Strengthening Java and OOP fundamentals
+* Practicing problem solving with C and Java
+* Building practical projects
+* Improving Git and GitHub workflows
 
-- Data structures and algorithms
-- Problem solving with C and Java
-- Writing cleaner README files and project documentation
-- Building practical software projects
-
-## Tech Stack
-
-```text
-Languages:      C, Java
-Version Control: Git, GitHub
-Tools:          IntelliJ IDEA, VS Code
-Focus Areas:    Programming fundamentals, OOP, DSA practice
-```
-
-## Featured Work
+## 💻 Featured Work
 
 ### [C-Programming](https://github.com/naveenn8/C-Programming)
 
-C programming practice covering beginner programming concepts, arrays, number-based problems, loops, and problem-solving exercises.
+A collection of C programming practice covering fundamentals, loops, arrays, functions, number-based problems, and problem-solving exercises.
 
 ### [oops-java](https://github.com/naveenn8/oops-java)
 
-Java programming and OOP practice with beginner-friendly exercises for core syntax, control flow, arithmetic problems, and basic problem solving.
+Java practice focused on core programming concepts, OOP fundamentals, control flow, arithmetic problems, and beginner-level problem solving.
 
-## Placement Journey
+## 🎯 Placement Journey
 
-I am currently strengthening my programming fundamentals, improving my GitHub repositories, and preparing for software development placements through consistent practice in C, Java, DSA, and problem solving.
+Currently building a strong foundation in programming and computer science while preparing for software development placements.
 
-## Contact
+My current priority is to strengthen **DSA and problem-solving skills**, then apply them through practical Java projects.
 
-- GitHub: [@naveenn8](https://github.com/naveenn8)
-- Email: naveen93699@gmail.com
+## 📈 What's Next
+
+* Strengthen DSA fundamentals
+* Solve DSA problems consistently
+* Build practical Java projects
+* Improve problem-solving skills
+* Learn more software development fundamentals
+* Build a stronger project portfolio
+
+---
+
+**Learning consistently. Building gradually. Improving every day.**
