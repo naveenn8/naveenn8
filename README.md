@@ -1,53 +1,64 @@
-# Hi, I'm Naveen Kumar
+<div align="center">
 
-I am a B.Tech CSE student learning software development and building my programming fundamentals step by step.
+# Hi, I'm Naveen Kumar 👋
 
-Right now, my GitHub reflects my practice in C, Java, object-oriented programming basics, and problem-solving exercises. I am using this space to document my learning journey and improve the quality of my code, projects, and technical communication as I prepare for software development placements.
+**B.Tech CSE @ GLA University, Mathura · Building in public, one commit at a time**
 
-## Current Learning
+[![LeetCode](https://img.shields.io/badge/LeetCode-Naveenn__08-FFA116?style=flat&logo=leetcode&logoColor=white)](https://leetcode.com/u/Naveenn_08/)
+[![GitHub](https://img.shields.io/badge/GitHub-naveenn8-181717?style=flat&logo=github&logoColor=white)](https://github.com/naveenn8)
 
-**Current skills**
+</div>
 
-- C programming fundamentals
-- Java programming basics
-- Object-oriented programming practice
-- Git and GitHub for version control
+---
 
-**Currently learning**
+## 🚀 Currently building
 
-- Data structures and algorithms
-- Problem solving with C and Java
-- Writing cleaner README files and project documentation
-- Building practical software projects
+### Nova Notch — *launching soon*
+A Dynamic Island for the Mac notch, written in Swift/SwiftUI: music controls with synced lyrics, file shelf, clipboard history, timers, window snapping, a Mac health/cleaner tab and 80+ small tools — with a native Liquid Glass UI, ~0% idle CPU and a strict privacy-first design (no telemetry, everything stays on your Mac).
 
-## Tech Stack
+> First public release is on its way. ⭐ Watch this space.
 
-```text
-Languages:      C, Java
-Version Control: Git, GitHub
-Tools:          IntelliJ IDEA, VS Code
-Focus Areas:    Programming fundamentals, OOP, DSA practice
-```
+## 🧭 About me
 
-## Featured Work
+- 🎓 B.Tech Computer Science student at **GLA University, Mathura** (Class of 2029)
+- 🎯 Goal: become a competent software engineer and earn a good placement
+- 🌱 Currently strengthening **Java, DSA, OOP and C**, and learning Swift/macOS development by shipping real apps
+- 🧩 Interested in backend development, cloud/DevOps, AI agents and automation
+- 💡 I learn by building — practice repos below, real projects above
 
-### [C-Programming](https://github.com/naveenn8/C-Programming)
+## 🛠️ Tech stack
 
-C programming practice covering beginner programming concepts, arrays, number-based problems, loops, and problem-solving exercises.
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![Swift](https://img.shields.io/badge/Swift-F05138?style=flat&logo=swift&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=flat&logo=intellijidea&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+![macOS](https://img.shields.io/badge/macOS-000000?style=flat&logo=apple&logoColor=white)
 
-### [oops-java](https://github.com/naveenn8/oops-java)
+## 📚 Practice & learning
 
-Java programming and OOP practice with beginner-friendly exercises for core syntax, control flow, arithmetic problems, and basic problem solving.
+| Repo | What it is |
+|---|---|
+| **DSA** | Topic-wise Data Structures & Algorithms practice in Java — arrays, strings, linked lists, recursion, searching & sorting |
+| **oops-java** | Java fundamentals and OOP practice — syntax, control flow, number problems |
+| **C-Programming** | C programming practice — loops, conditionals, arrays and problem-solving basics |
 
-### [DSA](https://github.com/naveenn8/DSA)
+## 📈 GitHub stats
 
-A new repository for organizing Data Structures and Algorithms practice topic by topic as part of my placement preparation.
+<div align="center">
 
-## Placement Journey
+![Naveen's GitHub stats](https://github-readme-stats.vercel.app/api?username=naveenn8&show_icons=true&theme=tokyonight&hide_border=true)
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=naveenn8&layout=compact&theme=tokyonight&hide_border=true)
 
-I am currently strengthening my programming fundamentals, improving my GitHub repositories, and preparing for software development placements through consistent practice in C, Java, DSA, and problem solving.
+</div>
 
-## Contact
+## 📫 Reach me
 
-- GitHub: [@naveenn8](https://github.com/naveenn8)
+- LeetCode: [@Naveenn_08](https://leetcode.com/u/Naveenn_08/)
 - Email: naveen93699@gmail.com
+
+---
+
+<div align="center"><i>Consistency over intensity — small commits, every week.</i></div>
