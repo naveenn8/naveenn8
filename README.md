@@ -13,7 +13,7 @@
 
 ## 🚀 Currently building
 
-### Nova Notch — *launching soon*
+### [NotchNova](https://github.com/naveenn8/notchnova) — *launching soon*
 A Dynamic Island for the Mac notch, written in Swift/SwiftUI: music controls with synced lyrics, file shelf, clipboard history, timers, window snapping, a Mac health/cleaner tab and 80+ small tools — with a native Liquid Glass UI, ~0% idle CPU and a strict privacy-first design (no telemetry, everything stays on your Mac).
 
 > First public release is on its way. ⭐ Watch this space.
