@@ -13,10 +13,10 @@
 
 ## 🚀 Shipped
 
-### [NotchNova](https://github.com/naveenn8/notchnova) — *v0.1 live now* 🚀
-A Dynamic Island for the Mac notch, written in Swift/SwiftUI: music controls with synced lyrics, file shelf, clipboard history, timers, window snapping, a Mac health/cleaner tab and 80+ small tools — with a native Liquid Glass UI, ~0% idle CPU and a strict privacy-first design (no telemetry, everything stays on your Mac).
+### [NotchNova](https://github.com/naveenn8/notchnova) — *v0.4 live now* 🚀
+A Dynamic Island for the Mac notch, written in Swift/SwiftUI: approve your AI agents (Claude Code, Codex, Cursor, Antigravity) right from the notch, a deep whole-Mac cleaner, music from anywhere with a real seek bar, file shelf, clipboard history, 12 themes and 80+ tools in 3.9 MB — with a native Liquid Glass UI and a strict privacy-first design (no account, no telemetry).
 
-> **[Download NotchNova v0.1 free](https://github.com/naveenn8/notchnova/releases/tag/v0.1)** · Follow [@notch.nova](https://www.instagram.com/notch.nova/)
+> **[Download NotchNova v0.4 free](https://github.com/naveenn8/notchnova/releases/download/v0.4.0/NotchNova-0.4.0.dmg)** · Follow [@notch.nova](https://www.instagram.com/notch.nova/)
 
 ## 🧭 About me
 
